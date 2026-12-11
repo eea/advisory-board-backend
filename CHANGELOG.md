@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/advisory-board-backend/releases/tag/6.1.6-3) - 2026-12-11T14:08:01Z
+
+### Internal
+
+- chore(docker): run container as numeric non-root user 500:500 by default - [Alin Voinea -  [`3cdd372`](https://github.com/eea/advisory-board-backend/commit/3cdd37261740dc26421ef7dc5dad20417b713fd3)]
+- fix Dockerfile - [Teodor Voicu -  [`738f3f8`](https://github.com/eea/advisory-board-backend/commit/738f3f80e0f53eb021ce0b0496aaedf9a7fbc650)]
+
 ## [6.1.6-2](https://github.com/eea/advisory-board-backend/releases/tag/6.1.6-2) - 2026-11-12T00:30:20Z
 
 ### Plone
