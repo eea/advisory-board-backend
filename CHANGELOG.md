@@ -1,6 +1,31 @@
 # Changelog
 
 
+## [6.1.6-4](https://github.com/eea/advisory-board-backend/releases/tag/6.1.6-4) - 2026-12-15T14:31:58Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.6-2 ~ 6.1.6-3 
+
+##### eeacms/plone-backend:[6.1.6-3](https://github.com/eea/plone-backend/releases/tag/6.1.6-3)
+###### Internal
+
+- ci(jenkins): build, test and push plone-backend image to Docker Hub from Jenkins
+
+On master push eeacms/plone-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 - [`627f99c`](https://github.com/eea/plone-backend/commit/627f99c9670813c5c7da9e77f9cd34de414d2a02)]
+
+### Internal
+
+- ci(jenkins): build, test and push advisory-board-backend image to Docker Hub from Jenkins
+
+On master push eeacms/advisory-board-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`bf63ba0`](https://github.com/eea/advisory-board-backend/commit/bf63ba09ca0407bac1f4845361457069bca1dc1b)]
+- ci(jenkins): build and push advisory-board-backend-devel image from Jenkins
+
+On master, right after eeacms/advisory-board-backend:latest is pushed and while it is
+still on the node, build develop/ and push eeacms/advisory-board-backend-devel:latest. - [valentinab25 -  [`a641a82`](https://github.com/eea/advisory-board-backend/commit/a641a8253817001db29ed7296d04958d9d0d0f86)]
+
 ## [6.1.6-3](https://github.com/eea/advisory-board-backend/releases/tag/6.1.6-3) - 2026-12-11T14:08:01Z
 
 ### Internal
