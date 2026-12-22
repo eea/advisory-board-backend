@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [6.1.7-4](https://github.com/eea/advisory-board-backend/releases/tag/6.1.7-4) - 2026-12-22T18:29:31Z
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest. - [valentinab25 -  [`54ea4ff`](https://github.com/eea/advisory-board-backend/commit/54ea4ffa881dedc494e0027d0c3bf626aa03925c)]
+
 ## [6.1.7-3](https://github.com/eea/advisory-board-backend/releases/tag/6.1.7-3) - 2026-12-17T01:09:49Z
 
 ### Plone
